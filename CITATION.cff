@@ -1,0 +1,41 @@
+cff-version: 1.2.0
+
+title: "SustainHE-Med"
+
+message: "If you use this repository, please cite both the repository and the accompanying journal article."
+
+type: software
+
+authors:
+  - family-names: Abdullahi
+    given-names: Monday Jubrin
+    affiliation: School of Technology, Woxsen University, Hyderabad, India
+    email: abdullahi.monday@woxsen.edu.in
+
+repository-code: https://github.com/AMJ-007/SustainHE-Med
+
+abstract: >
+  SustainHE-Med is an open-source implementation of a secure,
+  privacy-preserving, and sustainable healthcare inference framework
+  based on CKKS homomorphic encryption for encrypted clinical prediction
+  in resource-constrained environments.
+
+  preferred-citation:
+  type: article
+  title: "Toward Secure and Privacy-Preserving AI-Driven Healthcare: A Sustainable Homomorphic Encryption Framework for Clinical Prediction in Resource-Constrained Environments"
+  authors:
+    - family-names: Abdullahi
+      given-names: Monday Jubrin
+
+keywords:
+  - Homomorphic Encryption
+  - CKKS
+  - Healthcare AI
+  - Privacy-Preserving Machine Learning
+  - Secure AI
+  - Clinical Prediction
+
+license: MIT
+
+version: "1.0.0"
+date-released: 2026-06-28

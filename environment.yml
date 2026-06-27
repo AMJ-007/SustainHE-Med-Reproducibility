@@ -1,0 +1,22 @@
+name: sustainhe-med
+
+channels:
+
+* conda-forge
+* defaults
+
+dependencies:
+
+* python=3.11
+* pip
+* numpy
+* pandas
+* matplotlib
+* scikit-learn
+* psutil
+* notebook
+* jupyter
+* pip:
+
+  * tenseal>=0.3.16
+  * ucimlrepo>=0.0.7
