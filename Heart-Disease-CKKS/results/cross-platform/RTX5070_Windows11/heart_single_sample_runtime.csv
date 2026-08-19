@@ -1,0 +1,6 @@
+Component,Time_seconds
+Plaintext inference,0.0
+Encryption,0.0029990673065185547
+Encrypted inference,0.007006168365478516
+Decryption,0.0
+Total HE pipeline,0.01000523567199707
