@@ -20,4 +20,5 @@ Thumbs.db
 *.log
 
 # Jupyter
-*.nbconvert.ipynb
+*.nbconvert.ipynbsystem test/
+system test/
